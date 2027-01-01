@@ -139,89 +139,11 @@ A typical application may use these concepts together:
 
 This is a conceptual relationship, not a required architecture. You can build Agentic AI without LangChain or LangGraph, and LangGraph can be used independently.
 
-## 7. What should you learn, and in what order?
+## What is doc string?
+A docstring is a special type of comment used in programming to describe the purpose and functionality of a function, class, or module. It is typically enclosed in triple quotes (""" or ''') and is placed immediately after the definition of the function, class, or module.
 
-### Step 1: Generative AI fundamentals
-- LLMs
-- Tokens and context windows
-- Temperature
-- Prompt engineering
-- System, Human and AI messages
-- Streaming
-
-### Step 2: LangChain
-- Chat models
-- Prompt templates
-- Output parsers
-- Tool calling
-- Agents
-- Document loaders
-- Text splitters
-
-### Step 3: Retrieval-Augmented Generation (RAG)
-- Embeddings
-- Vector databases
-- Similarity search
-- Retrieval
-- Connecting retrieved context to an LLM
-
-### Step 4: LangGraph
-- State
-- Nodes and edges
-- Conditional edges
-- Loops
-- Checkpointing
-- Human approval
-
-### Step 5: Agentic AI projects
-- Research agent
-- Tool-using agent
-- Multi-agent systems
-- Memory and planning
-
-## 8. Interview questions to prepare
-
-1. What is Generative AI?
-2. What is an LLM?
-3. What is an AI agent?
-4. What is the difference between an AI chatbot and an AI agent?
-5. What is LangChain?
-6. What is LangGraph?
-7. What are nodes and edges in LangGraph?
-8. What is tool calling?
-9. What is RAG?
-10. What is the difference between LangChain and LangGraph?
-11. What is a multi-agent architecture?
-12. What is agent memory?
-
-## 9. Quick revision
-
-| Term | Remember this |
-|---|---|
-| GenAI | Generates new content. |
-| LLM | A language model that processes and generates text. |
-| Agentic AI | AI systems that plan and act toward goals. |
-| LangChain | Building blocks for LLM applications. |
-| LangGraph | Stateful workflow and agent orchestration. |
-| Node | A step in a graph workflow. |
-| Edge | Defines the transition between nodes. |
-| State | Data shared across workflow steps. |
-| Tool calling | An LLM requests an external tool to perform an action. |
-| RAG | Retrieves relevant information and supplies it to an LLM. |
-
-## 10. Final learning advice
-
-First become comfortable with LLM fundamentals, LangChain, and tool calling. Then learn RAG and LangGraph. After that, build practical agent projects.
-
-Do not jump straight into complex multi-agent systems before understanding the fundamentals.
-"""
-
-output_path = "/mnt/data/GenAI_AgenticAI_LangChain_LangGraph_Notes.md"
-pypandoc.convert_text(
-    content,
-    "md",
-    format="md",
-    outputfile=output_path,
-    extra_args=["--standalone"]
-)
-print(f"Created: {output_path}")
+```Python 
+def add(a, b):
+    """This function adds two numbers."""
+    return a + b
+    
